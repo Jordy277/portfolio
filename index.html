@@ -3,60 +3,112 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Portfolio</title>
-    <meta name="description" content="Personal Portfolio Project" />
+    <title>Jordan Crofts | Portfolio</title>
+    <meta name="description" content="Portfolio of Jordan Crofts, game designer and developer" />
     <meta name="author" content="Jordan Crofts" />
-    <link rel="canonical" href="http://example.com/" />
     <link rel="icon" href="favicon.ico" />
-    <meta name="theme-color" content="#0a74da" />
-
-    <!-- Styles and scripts -->
     <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="script.js" defer></script>
 </head>
 <body>
 
-    <!-- Site header / nav -->
-    <header>
-        <div class="container">
-            <h1 class="site-title">Portfolio</h1>
-            <nav aria-label="Primary">
-                <ul class="nav-list">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Main content -->
-    <main id="main" class="container" role="main">
-        <section id="home" aria-labelledby="home-heading">
-            <h2 id="home-heading">Welcome</h2>
-            <p>Welcome Section</p>
-        </section>
-
-        <section id="about" aria-labelledby="about-heading">
-            <h2 id="about-heading">About</h2>
-            <p>About me</p>
-        </section>
-
-        <section id="projects" aria-labelledby="projects-heading">
-            <h2 id="projects-heading">Projects</h2>
-            <ul>
-                <li>Project A</li>
-                <li>Project B</li>
+<header>
+    <div class="container">
+        <nav aria-label="Primary">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-        </section>
-    </main>
+        </nav>
+    </div>
+</header>
 
-    <!-- Site footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="year"></span> Jordan Crofts. All rights reserved.</p>
+<main id="main" class="container" role="main">
+
+    <!-- Home / Hero -->
+    <section id="home" aria-labelledby="home-heading">
+        <h2 id="home-heading">Jordan Crofts</h2>
+        <p>Game Designer & Developer | Retro & Horror Game Enthusiast</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    <p>Hello! I'm Jordan Crofts, a 3D artist and game asset creator passionate about bringing game worlds to life. I specialize in modeling, texturing, and animating characters, environments, and props. I've collaborated on game projects with peers, contributing both assets and ideas to the overall design. Experienced with Unity 6 and Blender 4, I focus on creating polished, production-ready game content while exploring engaging gameplay experiences.</p>
+    
+    <!-- Skills / Tools Images -->
+    <div class="about-images">
+        <img src="images/blender.png" alt="Blender" class="about-image">
+        <img src="images/unity.png" alt="Unity" class="about-image">
+        <img src="images/java.png" alt="Java" class="about-image">
+    </div>
+</section>
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-grid">
+
+            <!-- Project 1: Seconds to Spare -->
+            <div class="project-card">
+                <img src="images/STS.png" alt="Seconds to Spare Cover" class="project-image">
+                <div class="project-content">
+                    <h3>Seconds to Spare</h3>
+                    <p class="project-preview">
+                        A first-person psychological survival-horror escape game in an abandoned hospital where an adaptive creature relentlessly stalks players.
+                    </p>
+                    <div class="project-details">
+                        <p>
+                            Players wield a finite hourglass to rewind time—but each use causes the environment to decay and the hunter to grow deadlier, turning time manipulation into a strategic risk-reward mechanic.
+                        </p>
+                        <a href="https://example.com/download" class="project-link" target="_blank">Coming Soon</a>
+                    </div>
+                    <button class="toggle-details">More Info ▼</button>
+                </div>
+            </div>
+
+            <!-- Project 2: WFC Dungeon Generator Tool -->
+            <div class="project-card">
+                <img src="images/WFC.JPG" alt="WFC Dungeon Generator Tool Cover" class="project-image">
+                <div class="project-content">
+                    <h3>WFC Dungeon Generator Tool</h3>
+                    <p class="project-preview">
+                        A Unity Editor tool that assembles modular 3D assets for dungeon layouts, tunnels, roads, and repetitive environments.
+                    </p>
+                    <div class="project-details">
+                        <p>
+                            Using the Wave Function Collapse algorithm, users can generate procedural levels with their own modular assets. The interface requires no coding, and parameters like grid size and tile selection are customizable.
+                        </p>
+                        <a href="https://example.com/download" class="project-link" target="_blank">Coming Soon</a>
+                    </div>
+                    <button class="toggle-details">More Info ▼</button>
+                </div>
+            </div>
+
         </div>
-    </footer>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p>If you'd like to get in touch or collaborate on a project, feel free to reach out:</p>
+        <ul class="contact-list">
+            <li>Email: <a href="mailto:croftsjordan2121@gmail.com">croftsjordan2121@gmail.com</a></li>
+            <li>LinkedIn: <a href="www.linkedin.com/in/jordan-crofts-634583355" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/jordan-crofts-634583355</a></li>
+            <li>GitHub: <a href="https://github.com/Jordy277" target="_blank" rel="noopener noreferrer">https://github.com/Jordy277</a></li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; <span id="year"></span> Jordan Crofts. All rights reserved.</p>
+    </div>
+</footer>
+
 </body>
 </html>
