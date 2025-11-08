@@ -1,113 +1,127 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Jordan Crofts | Portfolio</title>
-    <meta name="description" content="Portfolio of Jordan Crofts, game designer and developer" />
-    <meta name="author" content="Jordan Crofts" />
-    <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" href="style.css" />
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script src="script.js" defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jordan Crofts | Game Designer & 3D Artist</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
 
 <header>
-    <div class="container">
-        <nav aria-label="Primary">
-            <ul class="nav-list">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
+  <nav>
+    <ul class="nav-list">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#art">Art</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 
-<main id="main" class="container" role="main">
+<!-- Hero Section -->
+<section id="hero">
+  <video autoplay muted loop playsinline class="hero-bg">
+    <source src="videos/heroVideo.mp4" type="video/mp4">
+    <!-- Fallback for browsers that block autoplay -->
+    <img src="images/hero_render.jpg" alt="Hero Background" class="hero-fallback">
+  </video>
 
-    <!-- Home / Hero -->
-    <section id="home" aria-labelledby="home-heading">
-        <h2 id="home-heading">Jordan Crofts</h2>
-        <p>Game Designer & Developer | Retro & Horror Game Enthusiast</p>
-    </section>
+  <div class="hero-overlay"></div>
 
-    <!-- About -->
-    <section id="about" aria-labelledby="about-heading">
-    <h2 id="about-heading">About</h2>
-    <p>Hello! I'm Jordan Crofts, a 3D artist and game asset creator passionate about bringing game worlds to life. I specialize in modeling, texturing, and animating characters, environments, and props. I've collaborated on game projects with peers, contributing both assets and ideas to the overall design. Experienced with Unity 6 and Blender 4, I focus on creating polished, production-ready game content while exploring engaging gameplay experiences.</p>
-    
-    <!-- Skills / Tools Images -->
-    <div class="about-images">
-        <img src="images/blender.png" alt="Blender" class="about-image">
-        <img src="images/unity.png" alt="Unity" class="about-image">
-        <img src="images/java.png" alt="Java" class="about-image">
-    </div>
+  <div class="hero-content">
+    <h1>Jordan Crofts</h1>
+    <p>Game Designer • 3D Artist</p>
+    <a href="#about" class="scroll-down">↓</a>
+  </div>
 </section>
 
-    <!-- Projects -->
-    <section id="projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Projects</h2>
-        <div class="project-grid">
 
-            <!-- Project 1: Seconds to Spare -->
-            <div class="project-card">
-                <img src="images/STS.png" alt="Seconds to Spare Cover" class="project-image">
-                <div class="project-content">
-                    <h3>Seconds to Spare</h3>
-                    <p class="project-preview">
-                        A first-person psychological survival-horror escape game in an abandoned hospital where an adaptive creature relentlessly stalks players.
-                    </p>
-                    <div class="project-details">
-                        <p>
-                            Players wield a finite hourglass to rewind time—but each use causes the environment to decay and the hunter to grow deadlier, turning time manipulation into a strategic risk-reward mechanic.
-                        </p>
-                        <a href="https://example.com/download" class="project-link" target="_blank">Coming Soon</a>
-                    </div>
-                    <button class="toggle-details">More Info ▼</button>
-                </div>
-            </div>
+<!-- About Section -->
+<section id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I'm Jordan Crofts, a 3D artist and game designer studying a Bachelor of Game Design and Development at Macquarie University. I focus on creating game-ready 3D assets and interactive experiences, often inspired by the low-poly PSX aesthetic while exploring other styles and workflows. I’m passionate about how art, design, and systems come together to shape engaging player experiences.</p>
+    </div>
+    <img src="images/me1.jpeg" alt="Jordan Crofts" class="about-photo">
+  </div>
+</section>
 
-            <!-- Project 2: WFC Dungeon Generator Tool -->
-            <div class="project-card">
-                <img src="images/WFC.JPG" alt="WFC Dungeon Generator Tool Cover" class="project-image">
-                <div class="project-content">
-                    <h3>WFC Dungeon Generator Tool</h3>
-                    <p class="project-preview">
-                        A Unity Editor tool that assembles modular 3D assets for dungeon layouts, tunnels, roads, and repetitive environments.
-                    </p>
-                    <div class="project-details">
-                        <p>
-                            Using the Wave Function Collapse algorithm, users can generate procedural levels with their own modular assets. The interface requires no coding, and parameters like grid size and tile selection are customizable.
-                        </p>
-                        <a href="https://example.com/download" class="project-link" target="_blank">Coming Soon</a>
-                    </div>
-                    <button class="toggle-details">More Info ▼</button>
-                </div>
-            </div>
+<!-- Skills Row -->
+<section id="skills">
+  <div class="skills-row">
+    <img src="images/blender.png" alt="Blender Logo">
+    <img src="images/unity.png" alt="Unity Logo">
+    <img src="images/java.png" alt="Java Logo">
+    <img src="images/CLogo.png" alt="C# Logo">
+  </div>
+</section>
 
-        </div>
-    </section>
+<!-- Art Gallery -->
+<section id="art">
+  <h2>Art Gallery</h2>
+  <div class="art-grid">
+    <img src="images/art1.png" alt="Artwork 1">
+    <img src="images/art2.png" alt="Artwork 2">
+    <img src="images/art3.png" alt="Artwork 3">
+    <img src="images/art4.png" alt="Artwork 4">
+    <img src="images/art5.png" alt="Artwork 5">
+    <img src="images/art6.png" alt="Artwork 6">
+    <img src="images/art7.png" alt="Artwork 7">
+  </div>
+</section>
 
-    <!-- Contact -->
-    <section id="contact" aria-labelledby="contact-heading">
-        <h2 id="contact-heading">Contact</h2>
-        <p>If you'd like to get in touch or collaborate on a project, feel free to reach out:</p>
-        <ul class="contact-list">
-            <li>Email: <a href="mailto:croftsjordan2121@gmail.com">croftsjordan2121@gmail.com</a></li>
-            <li>LinkedIn: <a href="www.linkedin.com/in/jordan-crofts-634583355" target="_blank" rel="noopener noreferrer">www.linkedin.com/in/jordan-crofts-634583355</a></li>
-            <li>GitHub: <a href="https://github.com/Jordy277" target="_blank" rel="noopener noreferrer">https://github.com/Jordy277</a></li>
-        </ul>
-    </section>
+<!-- Fullscreen Art Modal -->
+<div id="lightbox">
+  <span class="close">&times;</span>
+  <img class="lightbox-img" src="" alt="">
+  <div class="nav-arrows">
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+  </div>
+</div>
 
-</main>
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article class="project-card">
+    <img src="images/STS.png" alt="Seconds to Spare">
+    <div class="project-content">
+      <h3>Seconds to Spare</h3>
+      <p>A first-person psychological horror game set in an abandoned hospital where time itself becomes a weapon and a curse</p>
+      <p><strong>Role:</strong> Lead 3D Moddler & Animator</p>
+      <a href="https://xelaronnoc.itch.io/seconds-to-spare" target="_blank" class="project-link">Download</a>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <img src="images/WFC.JPG" alt="WFC Dungeon Generator Tool">
+    <div class="project-content">
+      <h3>Dungeon Generator Tool</h3>
+      <p>A Unity Editor tool that procedurally assembles modular 3D assets into levels using the Wave Function Collapse algorithm</p>
+      <a href="https://github.com/COMP3180-25s2/comp3180-project-Jordy277" target="_blank" class="project-link">Download</a>
+    </div>
+  </article>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Feel free to reach out!</p>
+  <ul>
+    <li>Email: <a href="mailto:croftsjordan2121@gmail.com">croftsjordan2121@gmail.com</a></li>
+    <li>LinkedIn: <a href="https://www.linkedin.com/in/jordan-crofts-634583355" target="_blank">linkedin.com/in/jordan-crofts</a></li>
+    <li>GitHub: <a href="https://github.com/Jordy277" target="_blank">github.com/Jordy277</a></li>
+  </ul>
+</section>
 
 <footer>
-    <div class="container">
-        <p>&copy; <span id="year"></span> Jordan Crofts. All rights reserved.</p>
-    </div>
+  <p>&copy; <span id="year"></span> Jordan Crofts</p>
 </footer>
 
 </body>
